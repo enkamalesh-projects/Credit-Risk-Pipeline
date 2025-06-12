@@ -1,0 +1,14 @@
+environment: dev
+
+project:
+  name: credit-risk-pipeline
+
+data:
+  source_path: data/generated
+
+databricks:
+  catalog: credit_risk
+  schema: dev
+
+pipeline:
+  mode: batch

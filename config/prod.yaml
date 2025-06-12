@@ -1,0 +1,11 @@
+environment: prod
+
+project:
+  name: credit-risk-pipeline
+
+databricks:
+  catalog: credit_risk
+  schema: prod
+
+pipeline:
+  mode: batch

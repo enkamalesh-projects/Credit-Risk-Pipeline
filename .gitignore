@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Spark / local output
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Local generated data
+data/bronze/
+data/silver/
+data/gold/
+
+# Databricks local state
+.databricks/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Power BI local/cache files
+*.pbi/
+*.pbix.bak
